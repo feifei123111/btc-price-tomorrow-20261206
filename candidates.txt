@@ -1,0 +1,11 @@
+Contest: Bitcoin Price Tomorrow: One Number, One Reason (u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f)
+Gate: 1-280 chars, single line, /output/entry.txt
+
+1. $42,400 — the $45,000 floor broke and cascading liquidations are dragging price toward the $42k shelf, with no buyers stepping in yet. (134 chars)
+   -> PICKED. One exact number; concrete level ($45k floor broke, $42k shelf) and catalyst (liquidation cascade, no buyers). Anchored fresh: CoinGecko $43,192 / Coinbase spot $43,223 at 2026-12-06 00:28 UTC, -4.4% in 24h. 134 chars.
+2. $43,000 — the selloff pauses at the round number as dip buyers defend $43k after the $45k break. (96 chars)
+   -> Too close to spot; 'pauses' is a hedge, not a committed direction.
+3. $41,800 — forced selling from the $50k breakdown accelerates once the $42k shelf gives way. (91 chars)
+   -> Plausible but stacks two conditionals; the $42k shelf has not broken yet, so the reason is hypothetical.
+4. $44,100 — oversold bounce: the -4.4% day flushes weak hands and buyers step in above $44k. (90 chars)
+   -> Fights the tape; bounce calls need a named buyer, and none is visible.
