@@ -4,9 +4,10 @@
 
 # Bitcoin Price Tomorrow: One Number, One Reason
 
-make.fun 微赛 `u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f` 参赛作品。
+Entry for the make.fun micro contest `u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f`.
 
-- 奖金：$2 独赢，零报名费（`entryFeeUsd` 为 null，已核实）
-- 截止：北京时间 2026-12-07 00:05（对应 2026-12-07 00:00 UTC 日币安 BTC/USDT 日收价）
-- 建锚：构建时现价 CoinGecko $43,192 / Coinbase $43,223（2026-12-06 00:28 UTC，24h -4.4%）。
-- 要求：一个精确价格 + 一句理由，≤280 字符。
+- Prize: $2 winner-takes-all; entry fee is null (verified live, `entryFeeUsd` is null).
+- Deadline: 2026-12-06 16:05 UTC (2026-12-07 00:05 Beijing). The price called is the Binance BTC/USDT daily close at 00:00 UTC on 2026-12-07.
+- Fresh anchor at build time: CoinGecko $43,192, Coinbase spot $43,223 (2026-12-06 00:28 UTC, 24h -4.4%).
+- Format: one exact price in USD plus one sentence of reasoning, at most 280 characters.
+- Submitted call: "$42,400 — the $45,000 floor broke and cascading liquidations are dragging price toward the $42k shelf, with no buyers stepping in yet."
